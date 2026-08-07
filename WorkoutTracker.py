@@ -108,7 +108,7 @@ while True:
     try: 
         choice = int(input("Choice: "))
     except ValueError:
-        print("\nInvalid input. Please enter a number from 1-6.\n")
+        print("\nInvalid input. Please enter a number from 1-7.\n")
         continue
     
     if choice == 1:
