@@ -1,6 +1,8 @@
 # Learning projects
 
-This directory is reserved for earlier standalone Python exercises so they remain clearly
-separated from the production-oriented computer-vision package. The named legacy scripts
-(`ATM.py`, `Calculator2.py`, and `WorkoutTracker.py`) were not present in the repository when
-the project was reorganized.
+Earlier standalone Python exercises are preserved here so they remain clearly separated from
+the production-oriented computer-vision package:
+
+- `ATM.py`: command-line banking exercise
+- `Calculator2.py`: calculator exercise
+- `WorkoutTracker.py`: command-line workout logging exercise
